@@ -34,7 +34,7 @@
 //#define BOARD_FYSETC_E4               			//
 //#define BOARD_JACKPOT                 			// Uses TMC2209 drivers, untested!
 //#define BOARD_MKS_DLC32_MAX_V1        			// Has a ESP32-S3 MCU
-#define BOARD_MKS_DLC32_V2P0          			//
+//#define BOARD_MKS_DLC32_V2P0          			//
 //#define BOARD_MKS_TINYBEE_V1          			//
 //#define BOARD_OOZNEST_CNC                         // Has a ESP32-S3 MCU
 //#define BOARD_PIBOT_I2S_6_AXIS        			// PiBot 6-axis I2S board
@@ -48,7 +48,7 @@
 //#define BOARD_XPRO_V5                 			//
 //#define BOARD_GENERIC_S3              			// Generic map for ESP32-S3, untested - WIP!
 //#define BOARD_GENERIC_I2S_S3          			// Generic map for ESP32-S3 with I2S shift registers for I/O expansion, untested - WIP!
-//#define BOARD_MY_MACHINE              			// Add my_machine_map.h in the boards directory before enabling this!
+#define BOARD_MY_MACHINE              			// Add my_machine_map.h in the boards directory before enabling this!
 
 // Configuration
 // Uncomment to enable, for some a value > 1 may be assigned, if so the default value is shown.

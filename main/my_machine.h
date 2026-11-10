@@ -72,9 +72,6 @@
 #define TFT_ENABLE                1 // Enable TFT display plugin support.
 //#define TFT_DEBUG               1 // TFT debug log as [MSG:TFT ...] lines.
 #define TFT_PROBE_THICKNESS     14.70f // Touch plate thickness in mm.
-// Cycle start on J2 pin 4 (GPIO 4) idles high with nothing wired, which grblHAL
-// reads as pressed. Invert it so a button to GND works and an empty pin is idle.
-#define DEFAULT_CONTROL_SIGNALS_INVERT_MASK SIGNALS_CYCLESTART_BIT
 //#define MODBUS_ENABLE           1 // Set to 1 for auto direction, 2 for direction signal on auxiliary output pin.
 #define WEBUI_ENABLE            3 // Enable ESP3D-WEBUI plugin along with networking and SD card plugins.
 //#define WEBUI_AUTH_ENABLE       1 // Enable ESP3D-WEBUI authentication.
@@ -141,7 +138,7 @@
 // NOTE: If not enough pins are available assignment will silently fail.
 //#define PROBE_ENABLE            0 // Uncomment to disable probe input.
 //#define PROBE2_ENABLE           1 // Enable second regular probe input, depending on the board the input assigned may be predefined.
-//#define TOOLSETTER_ENABLE       1 // Enable toolsetter input, depending on the board the input assigned may be predefined.
+#define TOOLSETTER_ENABLE       1 // Toolsetter on J2 pin 4 (GPIO 4) instead of cycle start, see tft/boards/mks_dlc32_2_0_tft_map.h.
 //#define SAFETY_DOOR_ENABLE      1
 //#define MOTOR_FAULT_ENABLE      1
 //#define MOTOR_WARNING_ENABLE    1

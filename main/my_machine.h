@@ -71,6 +71,9 @@
 // **********************
 #define TFT_ENABLE                1 // Enable TFT display plugin support.
 //#define TFT_DEBUG               1 // TFT debug log as [MSG:TFT ...] lines.
+// Cycle start on J2 pin 4 (GPIO 4) idles high with nothing wired, which grblHAL
+// reads as pressed. Invert it so a button to GND works and an empty pin is idle.
+#define DEFAULT_CONTROL_SIGNALS_INVERT_MASK SIGNALS_CYCLESTART_BIT
 //#define MODBUS_ENABLE           1 // Set to 1 for auto direction, 2 for direction signal on auxiliary output pin.
 //#define WEBUI_ENABLE            3 // Enable ESP3D-WEBUI plugin along with networking and SD card plugins.
 //#define WEBUI_AUTH_ENABLE       1 // Enable ESP3D-WEBUI authentication.
